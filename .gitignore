@@ -1,0 +1,17 @@
+# Python bytecode & virtualenvs
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+
+# C/C++ build outputs & compiled benchmark drivers
+prototype/mpc-lib/build/
+prototype/mpc-lib/build_*/
+prototype/bin/
+
+# Ephemeral runtime scratch directories
+prototype/.eval_tmp/
+runs_tmp/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm

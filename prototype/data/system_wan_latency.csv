@@ -1,0 +1,21 @@
+wan_rtt_ms,policy,policy_label,cap,post_bind_retry_rate,arrival_rate_rps,n_seeds,n_requests_per_seed,wan_injection_method,mean_e2e_latency_ms,mean_e2e_latency_std,p95_e2e_latency_ms,p95_e2e_latency_std,speedup_vs_ondemand_mean,speedup_vs_ondemand_p95
+0,jit_nb4,JIT-NB (b=4),4,0.10,10.0,5,60,userspace_tcp_delay_proxy,5.92,0.23,8.74,1.40,68.91,48.99
+0,jit_nb1,JIT-NB (b=1),1,0.10,10.0,5,60,userspace_tcp_delay_proxy,5.88,0.17,9.09,0.42,69.34,47.09
+0,strict_nb,Strict-NB (b=1),1,0.10,10.0,5,60,userspace_tcp_delay_proxy,6.19,0.31,9.31,1.02,65.93,45.99
+0,deferred,Deferred,1,0.10,10.0,5,60,userspace_tcp_delay_proxy,5.19,0.18,7.29,0.80,78.60,58.73
+0,on_demand_nb4,On-demand-NB (b=4),4,0.10,10.0,5,60,userspace_tcp_delay_proxy,407.77,3.61,428.23,12.01,1.00,1.00
+20,jit_nb4,JIT-NB (b=4),4,0.10,10.0,5,60,userspace_tcp_delay_proxy,96.80,1.90,139.11,10.44,6.98,5.20
+20,jit_nb1,JIT-NB (b=1),1,0.10,10.0,5,60,userspace_tcp_delay_proxy,102.85,3.03,175.38,9.32,6.57,4.12
+20,strict_nb,Strict-NB (b=1),1,0.10,10.0,5,60,userspace_tcp_delay_proxy,110.27,3.47,197.22,31.77,6.13,3.67
+20,deferred,Deferred,1,0.10,10.0,5,60,userspace_tcp_delay_proxy,67.05,0.57,68.65,1.31,10.07,10.54
+20,on_demand_nb4,On-demand-NB (b=4),4,0.10,10.0,5,60,userspace_tcp_delay_proxy,675.50,5.85,723.24,15.12,1.00,1.00
+50,jit_nb4,JIT-NB (b=4),4,0.10,10.0,5,60,userspace_tcp_delay_proxy,231.46,4.12,333.77,26.41,4.60,3.49
+50,jit_nb1,JIT-NB (b=1),1,0.10,10.0,5,60,userspace_tcp_delay_proxy,246.75,7.43,423.07,22.26,4.31,2.75
+50,strict_nb,Strict-NB (b=1),1,0.10,10.0,5,60,userspace_tcp_delay_proxy,265.20,8.84,476.22,80.89,4.01,2.45
+50,deferred,Deferred,1,0.10,10.0,5,60,userspace_tcp_delay_proxy,158.97,1.19,158.28,0.96,6.69,7.36
+50,on_demand_nb4,On-demand-NB (b=4),4,0.10,10.0,5,60,userspace_tcp_delay_proxy,1063.67,9.74,1165.12,25.47,1.00,1.00
+100,jit_nb4,JIT-NB (b=4),4,0.10,10.0,5,60,userspace_tcp_delay_proxy,455.29,8.54,656.23,54.13,3.82,3.01
+100,jit_nb1,JIT-NB (b=1),1,0.10,10.0,5,60,userspace_tcp_delay_proxy,486.09,14.52,834.00,43.07,3.58,2.37
+100,strict_nb,Strict-NB (b=1),1,0.10,10.0,5,60,userspace_tcp_delay_proxy,522.16,17.51,939.18,159.55,3.33,2.10
+100,deferred,Deferred,1,0.10,10.0,5,60,userspace_tcp_delay_proxy,312.46,2.36,309.50,0.69,5.57,6.38
+100,on_demand_nb4,On-demand-NB (b=4),4,0.10,10.0,5,60,userspace_tcp_delay_proxy,1739.73,103.18,1973.24,182.09,1.00,1.00

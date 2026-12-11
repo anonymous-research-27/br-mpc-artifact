@@ -1,0 +1,5 @@
+cap_b,policy_label,n_seeds,requests_per_seed,total_signing_calls,offline_preproc_ms,offline_preproc_std,online_base_sign_ms,online_rerand_ms,online_sqlite_wal_ms,online_total_ms,online_total_std,online_pct_of_offline
+1,JIT-NB (b=1),5,200,1000,390.931,1.556,2.6132,0.4902,3.3517,6.4551,0.1601,1.65
+2,JIT-NB (b=2),5,200,1000,389.560,1.407,2.6265,0.4781,3.3763,6.4809,0.1430,1.66
+4,JIT-NB (b=4),5,200,1000,389.554,0.604,2.6464,0.4843,3.4956,6.6263,0.1125,1.70
+8,JIT-NB (b=8),5,200,1000,389.804,0.604,2.6410,0.4799,3.4160,6.5370,0.1395,1.68
